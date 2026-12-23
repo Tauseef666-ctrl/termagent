@@ -9,6 +9,18 @@ and a responsive terminal UI into one Node.js CLI.
 It is designed for environments where heavy native runtimes are a bad bargain,
 especially Termux on older Android devices.
 
+[![npm version](https://img.shields.io/npm/v/@whoops-1/termagent.svg)](https://www.npmjs.com/package/@whoops-1/termagent)
+[![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-5FA04E?logo=nodedotjs&logoColor=white)](https://nodejs.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Architecture](https://img.shields.io/badge/Docs-Architecture%20%26%20Setup-1f6feb)](ARCHITECTURE.md)
+[![Good first issues](https://img.shields.io/badge/Contributing-Good%20First%20Issues-2ea043)](docs/GOOD_FIRST_ISSUES.md)
+
+<img src="phase14d-shots/14d-desktop.png" alt="TermAgent Web View showing a coding session with plan, verification, permissions and changed files" width="820" />
+
+<p><sub>TermAgent Web View (<code>termagent --serve</code>) attached to a local session. The same runtime drives the terminal UI, shown below.</sub></p>
+
+<img src="phase12b-picker-80.png" alt="TermAgent terminal UI command picker" width="520" />
+
 ## Install
 
 ### npm
@@ -46,6 +58,13 @@ termagent-device-smoke
 
 This checks the Node version, platform/architecture, startup path, and the
 absence of native production addons.
+
+## Who it's for
+
+- **Termux and ARMv7 Android users** who need a capable coding agent without native add-ons or a heavy runtime.
+- **Terminal-first developers** who want persistent sessions, tools, MCP, plugins, sub-agents and a keyboard-driven TUI in one CLI.
+- **Self-hosters** who want a loopback-first headless HTTP/SSE service for browser or editor clients.
+- **Plugin and skill authors** building on the declarative marketplace and pure skill registry.
 
 ## Quick start
 
@@ -330,6 +349,8 @@ UI verification material for the larger implementation history.
 - `docs/DEVICE_TEST.md` — Termux/ARMv7 verification procedure
 - `docs/AUTHORING-PLUGINS.md` — plugin authoring
 - `docs/AUTHORING-SKILLS.md` — pure-skill authoring
+- `docs/GOOD_FIRST_ISSUES.md` — starter tasks grounded in the current tree
+- `docs/COLLABORATION-STARTERS.md` — contribution fork and starter-repository contract
 
 ## Project status
 
@@ -342,4 +363,10 @@ ARMv7 device.
 
 ## License
 
-MIT.
+MIT. See [LICENSE](LICENSE).
+
+## Maintainer notes
+
+- **Social preview:** GitHub does not expose the repository social preview through its API.
+  Upload [`docs/social-preview.png`](docs/social-preview.png) (1280 × 640) manually in
+  **Settings → Social preview**.
